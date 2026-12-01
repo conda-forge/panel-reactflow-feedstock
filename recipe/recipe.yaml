@@ -1,6 +1,6 @@
 context:
   name: panel-reactflow
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/panel_reactflow-${{ version }}.tar.gz
-  sha256: 0e3b4bfac746e947ae18cbe072d908682329d5c35be82f207cec924738524c7f
+  sha256: 4d4960eed973ee258515fe77101a97dec395d3ca9558edea0d29995afd2de126
 
 build:
   noarch: python
